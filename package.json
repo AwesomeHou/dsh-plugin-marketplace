@@ -24,7 +24,7 @@
   ],
   "scripts": {
     "check": "node --check lib/index.js && node --check lib/client.js",
-    "test": "node test/installed-tab-ui.test.mjs && node test/store-pin.test.mjs && node test/self-update-source.test.mjs",
+    "test": "node test/installed-tab-ui.test.mjs && node test/store-pin.test.mjs && node test/self-update-source.test.mjs && node --test test/search-order.test.mjs",
     "test:flows": "node test/uninstall-serial.test.mjs && node test/http-flow.test.mjs && node test/install-flow.test.mjs"
   },
   "dsh": {
